@@ -1,0 +1,3 @@
+query,rows_returned,time_ms,query_plan,est_rows_scanned,est_kb_scanned
+Full Table Scan (all dates & zones),1,1.107,SCAN refined_trips,2500,537.11
+Date + Zone Filtered (composite index),1,0.344,SEARCH refined_trips USING INDEX idx_trips_date_zone (event_date=? AND pickup_zone=?),359,77.13

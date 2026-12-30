@@ -1,0 +1,8 @@
+source,file_name,raw_path,batch_id,ingestion_date,checksum_md5,size_bytes,ingested_at,state
+drivers,drivers.csv,storage\raw\drivers\ingestion_date=2026-12-30\batch_id=batch_001\drivers.csv,batch_001,2026-12-30,a5e0249a2c63230c7f46e86b939b00bd,4132,2026-12-30T21:49:42,LANDED
+gps_events,gps_events.json,storage\raw\gps_events\ingestion_date=2026-12-30\batch_id=batch_001\gps_events.json,batch_001,2026-12-30,3467da798c9084692246edaeb2b786c9,1561819,2026-12-30T21:49:42,LANDED
+payments,payments.csv,storage\raw\payments\ingestion_date=2026-12-30\batch_id=batch_001\payments.csv,batch_001,2026-12-30,fde00562490e8a96e54c627abdbd02e3,140889,2026-12-30T21:49:42,LANDED
+service_incidents,service_incidents.csv,storage\raw\service_incidents\ingestion_date=2026-12-30\batch_id=batch_001\service_incidents.csv,batch_001,2026-12-30,4672b718854e3d470f2070da72c05221,16368,2026-12-30T21:49:42,LANDED
+stream_events,stream_events.json,storage\raw\stream_events\ingestion_date=2026-12-30\batch_id=batch_001\stream_events.json,batch_001,2026-12-30,deb2ed1a27ae22da65f98c5cbb6942e9,4184925,2026-12-30T21:49:42,LANDED
+trips,trips.csv,storage\raw\trips\ingestion_date=2026-12-30\batch_id=batch_001\trips.csv,batch_001,2026-12-30,b314711e0ec62ada2599f94a3ab1d0cf,321506,2026-12-30T21:49:42,LANDED
+vehicles,vehicles.csv,storage\raw\vehicles\ingestion_date=2026-12-30\batch_id=batch_001\vehicles.csv,batch_001,2026-12-30,fffd0dff7c51c4b0ee67586a0aab682a,3111,2026-12-30T21:49:42,LANDED

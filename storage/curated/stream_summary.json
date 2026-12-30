@@ -1,0 +1,10 @@
+{
+  "trip_valid": 11723,
+  "trip_dups_dropped": 80,
+  "trip_late": 341,
+  "gps_valid": 6040,
+  "gps_dups_dropped": 100,
+  "gps_late": 40,
+  "quarantined": 40,
+  "windows_5min": 1489
+}

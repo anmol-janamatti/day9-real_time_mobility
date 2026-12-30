@@ -1,0 +1,242 @@
+[
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_000",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_000\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_001",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_001\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_002",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_002\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_003",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_003\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_004",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_004\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_005",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_005\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_006",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_006\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_007",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_007\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_008",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_008\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_009",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_009\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_010",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_010\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_011",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_011\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_012",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_012\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_013",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_013\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "trip_events",
+    "event_id": "BAD_EV_014",
+    "reason_code": "INVALID_EVENT_TYPE",
+    "raw": "{\"event_id\": \"BAD_EV_014\", \"event_type\": \"FLYING_AWAY\", \"event_time\": \"not-a-date\", \"publish_time\": \"2026-12-28T06:00:00\", \"schema_version\": \"1.0\", \"sequence_no\": 1, \"payload\": {\"trip_id\": \"T99999\"}}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_000",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_000\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_001",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_001\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_002",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_002\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_003",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_003\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_004",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_004\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_005",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_005\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_006",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_006\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_007",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_007\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_008",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_008\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_009",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_009\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_010",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_010\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_011",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_011\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_012",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_012\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_013",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_013\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_014",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_014\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_015",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_015\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_016",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_016\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_017",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_017\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_018",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_018\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_019",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_019\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_020",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_020\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_021",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_021\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_022",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_022\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_023",
+    "reason_code": "INVALID_SPEED",
+    "raw": "{\"event_id\": \"GPS_BAD_023\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 12.97, \"longitude\": 77.59, \"speed_kmph\": -10.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  },
+  {
+    "topic": "gps_events",
+    "event_id": "GPS_BAD_024",
+    "reason_code": "INVALID_LATITUDE",
+    "raw": "{\"event_id\": \"GPS_BAD_024\", \"trip_id\": \"T00001\", \"vehicle_id\": \"V0001\", \"event_time\": \"2026-12-28T06:00:00\", \"publish_time\": \"2026-12-28T06:00:00\", \"latitude\": 999.0, \"longitude\": 77.59, \"speed_kmph\": 40.0, \"heading\": 90, \"device_id\": \"DEV0001\"}"
+  }
+]

@@ -1,0 +1,7 @@
+test,status,evidence
+1. Duplicate Replay (3x),PASS,"kept=1, dups_dropped=2"
+2. Out-of-Order Events,PASS,final_status=COMPLETED
+3. Late GPS Event Flagging,PASS,"is_late=1, delay_min=25.0"
+4. Poison Message Quarantine,PASS,"valid=1, quarantined=2, reasons=['INVALID_LATITUDE', 'MALFORMED_JSON']"
+5. Partial Load Idempotent Rerun,PASS,rows_after_double_upsert=1
+6. Payment Mismatch Gate Block,PASS,"gate=BLOCKED, orphan_pct=50.0%"

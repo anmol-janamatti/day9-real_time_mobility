@@ -1,0 +1,8 @@
+CITYPULSE FAILURE-INJECTION TEST REPORT
+==================================================
+[PASS] 1. Duplicate Replay (3x) -> kept=1, dups_dropped=2
+[PASS] 2. Out-of-Order Events -> final_status=COMPLETED
+[PASS] 3. Late GPS Event Flagging -> is_late=1, delay_min=25.0
+[PASS] 4. Poison Message Quarantine -> valid=1, quarantined=2, reasons=['INVALID_LATITUDE', 'MALFORMED_JSON']
+[PASS] 5. Partial Load Idempotent Rerun -> rows_after_double_upsert=1
+[PASS] 6. Payment Mismatch Gate Block -> gate=BLOCKED, orphan_pct=50.0%

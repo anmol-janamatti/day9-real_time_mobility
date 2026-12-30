@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "allowed_lateness_minutes": 10,
+  "zones": ["Downtown", "Airport", "TechPark", "Suburbs", "Harbor"],
+  "gps": {
+    "required_fields": ["event_id", "trip_id", "vehicle_id", "event_time", "latitude", "longitude", "speed_kmph", "heading", "device_id"],
+    "latitude_range": [-90, 90],
+    "longitude_range": [-180, 180],
+    "speed_kmph_range": [0, 180],
+    "heading_range": [0, 360]
+  },
+  "trip_event": {
+    "required_fields": ["event_id", "event_type", "event_time", "publish_time", "schema_version", "payload"],
+    "allowed_event_types": ["BOOKED", "DRIVER_ASSIGNED", "ARRIVED", "STARTED", "COMPLETED", "CANCELLED"],
+    "allowed_schema_versions": ["1.0"]
+  },
+  "payment": {
+    "required_fields": ["payment_id", "trip_id", "payment_time", "amount", "payment_status", "payment_method", "transaction_reference"],
+    "allowed_statuses": ["CAPTURED", "PARTIAL", "FAILED", "REFUNDED"],
+    "min_amount": 0.01
+  },
+  "retention_policy": {
+    "raw_days": 90,
+    "quarantine_days": 30,
+    "curated_days": 365
+  }
+}
